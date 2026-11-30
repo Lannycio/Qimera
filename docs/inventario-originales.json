@@ -1,0 +1,2601 @@
+[
+  {
+    "path": "01_Mockups/1. Portada Qimera_ Moda, Arte y Comunidad.png",
+    "bytes": 3350251,
+    "sha256": "1fa77c854f4344fc1484900d95fc2767f8c774aead86ea7ca5629b97fe310bac",
+    "width": 1024,
+    "height": 1535,
+    "mode": "RGB",
+    "image_index": 0
+  },
+  {
+    "path": "01_Mockups/1.1 Portada Qimera, Colección y Comunidad - boton playlist.png",
+    "bytes": 2968614,
+    "sha256": "0dd5d017a8fe3d999b312dcee496f73828daf19a9978533832cde79e1f9e4b2f",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGB",
+    "image_index": 1
+  },
+  {
+    "path": "01_Mockups/2. Qimera_Revista.webp",
+    "bytes": 2166878,
+    "sha256": "a6ea158f7505dd57e175f6a18e50c1e7c415db88020b09ada72419aeac2ec588",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGB",
+    "image_index": 2
+  },
+  {
+    "path": "01_Mockups/2.2 Qimera_Revista interacción.webp",
+    "bytes": 2130914,
+    "sha256": "7f9b9e2f3c14c4089f468670c6a06049cd55854c598cf156045d95432f8807b1",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGB",
+    "image_index": 3
+  },
+  {
+    "path": "01_Mockups/2.3 Qimera_Revista -Entrevistas.webp",
+    "bytes": 1945782,
+    "sha256": "50bc82e7c6db6efdabb2cb939bd8493a67e7ea1ff014edb4872abf9bac018fde",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGB",
+    "image_index": 4
+  },
+  {
+    "path": "01_Mockups/2.4 Qimera_Revista -Backstage exclusivo de Qimera.webp",
+    "bytes": 1969604,
+    "sha256": "ca6c6188de152101b8aa4e9727618adea820ac9866c507d76cbcaa6969b04342",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGB",
+    "image_index": 5
+  },
+  {
+    "path": "01_Mockups/3. Colección Qimera.webp",
+    "bytes": 2219734,
+    "sha256": "0b1ed91b73bbf007d9b2f41bb2ce49cf11b673ccc72a2664197c5176e270da3b",
+    "width": 1122,
+    "height": 1402,
+    "mode": "RGB",
+    "image_index": 6
+  },
+  {
+    "path": "01_Mockups/3.1 Colección Qimera_ Exclusivo.png",
+    "bytes": 3148688,
+    "sha256": "9eae158fdea81305e9b8e0649a6e450d0c9b7fe1acc28465588c4054f71b8e64",
+    "width": 1122,
+    "height": 1402,
+    "mode": "RGB",
+    "image_index": 7
+  },
+  {
+    "path": "01_Mockups/4. Colaboradores Qimera.webp",
+    "bytes": 2177750,
+    "sha256": "c3b37f29b69c3f97af837eba9c2d62f4cdb95dc13b544c2169700a60ff56e966",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGB",
+    "image_index": 8
+  },
+  {
+    "path": "01_Mockups/4.1 Colaboradores Qimera- Perfil de colaborador.png",
+    "bytes": 2808913,
+    "sha256": "9bf167fd90cb6586dcc9e3e0c6d222221d22354aa7df5b6432dcac16122a45ec",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGB",
+    "image_index": 9
+  },
+  {
+    "path": "01_Mockups/5. Comunidad Qimera_ Muro de Inspiración Punk.webp",
+    "bytes": 2287708,
+    "sha256": "de324d77964aa04111b9b3f93de90d3e822c48389a7c1c0b68eb2e4999a4cdf5",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGB",
+    "image_index": 10
+  },
+  {
+    "path": "01_Mockups/6. Perfil de usuario estándar de Qimera sin suscripción.webp",
+    "bytes": 1795606,
+    "sha256": "ef966f3cbd8814d7d1b086f15a2c10b2e717940ce4ddb3a48d744e24a54752d5",
+    "width": 1199,
+    "height": 1312,
+    "mode": "RGB",
+    "image_index": 11
+  },
+  {
+    "path": "01_Mockups/6.1Perfil de usuario Qimera con Suscripción Activa.webp",
+    "bytes": 1888958,
+    "sha256": "c3f7b128fcbf1ecf11a404bf66fd4b4715cefcbf041e095b403de31133b1f6dd",
+    "width": 1199,
+    "height": 1312,
+    "mode": "RGB",
+    "image_index": 12
+  },
+  {
+    "path": "01_Mockups/6.2 Perfil de usuario Qimera - Comunidad.webp",
+    "bytes": 1983958,
+    "sha256": "e0b8338e52016c19bcaf2419ddaedbe941cf42ed45c4a0e6a9c5ce8c9a5689c5",
+    "width": 1199,
+    "height": 1312,
+    "mode": "RGB",
+    "image_index": 13
+  },
+  {
+    "path": "01_Mockups/6.3 Perfil de usuario Qimera - Suscripción - Elegir Plan.png",
+    "bytes": 1986062,
+    "sha256": "cab61ef239e055b34d5610dd11b23d59103da7603008b0e43804a92fe7bc277b",
+    "width": 1535,
+    "height": 1024,
+    "mode": "RGB",
+    "image_index": 14
+  },
+  {
+    "path": "01_Mockups/6.4 Perfil de usuario Qimera - Suscripción - Activa.png",
+    "bytes": 1901927,
+    "sha256": "52aa0c6652a738fea514981446539d6fa1140ab64851669b13d81dc1e6575f71",
+    "width": 1535,
+    "height": 1024,
+    "mode": "RGB",
+    "image_index": 15
+  },
+  {
+    "path": "02_Logotipo/Recurso 10@4x.png",
+    "bytes": 6603,
+    "sha256": "7da62fa1a64d1f858b2b77169006153e41fe7470e1ebcdc52906312e1490daf7",
+    "width": 146,
+    "height": 179,
+    "mode": "RGBA",
+    "image_index": 16
+  },
+  {
+    "path": "02_Logotipo/Recurso 11@4x.png",
+    "bytes": 21400,
+    "sha256": "519b5e1844635fd1ba42d62f04ff15a7a0bd2ea9057f26ab87ffcd48287436c9",
+    "width": 679,
+    "height": 149,
+    "mode": "RGBA",
+    "image_index": 17
+  },
+  {
+    "path": "02_Logotipo/Recurso 12@4x.png",
+    "bytes": 6712,
+    "sha256": "a525e7ee6e659ae4c42e2fe7ba3fcffa65072ea74cccd29706e2cce9f13be057",
+    "width": 146,
+    "height": 178,
+    "mode": "RGBA",
+    "image_index": 18
+  },
+  {
+    "path": "02_Logotipo/Recurso 13@4x.png",
+    "bytes": 21662,
+    "sha256": "02f4797cf3e670e891a1a4809e0219db16953e051064f31bad0ec74aa34ad5f3",
+    "width": 679,
+    "height": 149,
+    "mode": "RGBA",
+    "image_index": 19
+  },
+  {
+    "path": "02_Logotipo/Recurso 14@4x.png",
+    "bytes": 6625,
+    "sha256": "cfe15bcd8cf3396d5b550e8c8b0d03f1417815644569e29220f1876a7669c349",
+    "width": 146,
+    "height": 179,
+    "mode": "RGBA",
+    "image_index": 20
+  },
+  {
+    "path": "02_Logotipo/Recurso 15@4x.png",
+    "bytes": 21267,
+    "sha256": "2dc6ba290b468eab364218f2e3f25f5957db78ecf4984450777ac8bb87fe9280",
+    "width": 679,
+    "height": 149,
+    "mode": "RGBA",
+    "image_index": 21
+  },
+  {
+    "path": "02_Logotipo/Recurso 16@4x.png",
+    "bytes": 6436,
+    "sha256": "47c44caf3776cda65fce462e602994043bb8db81aa7023906291c56f5f91974c",
+    "width": 144,
+    "height": 175,
+    "mode": "RGBA",
+    "image_index": 22
+  },
+  {
+    "path": "02_Logotipo/Recurso 17@4x.png",
+    "bytes": 21134,
+    "sha256": "c5efb8d142b54eaed0d72698adb51c16ee74b8884df1b973be4d4e6f32ca08a1",
+    "width": 679,
+    "height": 149,
+    "mode": "RGBA",
+    "image_index": 23
+  },
+  {
+    "path": "02_Logotipo/Recurso 18@4x.png",
+    "bytes": 6546,
+    "sha256": "f2501448ba15a95be47e41505905005bbe9098d66bb26490c06284a86d66d3d7",
+    "width": 144,
+    "height": 175,
+    "mode": "RGBA",
+    "image_index": 24
+  },
+  {
+    "path": "02_Logotipo/Recurso 19@4x.png",
+    "bytes": 21683,
+    "sha256": "60b9a5b12af46f79defc8810a8e8368b17b5cfc2dfa5bcba460e67bc0bf0e7de",
+    "width": 679,
+    "height": 149,
+    "mode": "RGBA",
+    "image_index": 25
+  },
+  {
+    "path": "02_Logotipo/Recurso 1@4x.png",
+    "bytes": 21168,
+    "sha256": "dc2e423fb771b4c9c1afa391cf7bd9e943435dba43f16372fc0e8a41a867a899",
+    "width": 679,
+    "height": 149,
+    "mode": "RGBA",
+    "image_index": 26
+  },
+  {
+    "path": "02_Logotipo/Recurso 20@4x.png",
+    "bytes": 6512,
+    "sha256": "4bddd9e11cb61d7e1485f204a1e72b30454e5df8902e014ca810cbfa9dcce55a",
+    "width": 144,
+    "height": 175,
+    "mode": "RGBA",
+    "image_index": 27
+  },
+  {
+    "path": "02_Logotipo/Recurso 21@4x.png",
+    "bytes": 21412,
+    "sha256": "f251ce2184c31ab6249458617a08f5c435eb39fb0948a3a6abcda211ebd3b848",
+    "width": 679,
+    "height": 150,
+    "mode": "RGBA",
+    "image_index": 28
+  },
+  {
+    "path": "02_Logotipo/Recurso 22@4x.png",
+    "bytes": 6523,
+    "sha256": "ae13b147f8a50caa3720d375537191d0ae113c21f0b3796c0218a07d00ced562",
+    "width": 144,
+    "height": 175,
+    "mode": "RGBA",
+    "image_index": 29
+  },
+  {
+    "path": "02_Logotipo/Recurso 23@4x.png",
+    "bytes": 6477,
+    "sha256": "19d5c8ab39cb74246041e27b87f117793144199d9a0d244fa2e6f3fff65bc699",
+    "width": 143,
+    "height": 175,
+    "mode": "RGBA",
+    "image_index": 30
+  },
+  {
+    "path": "02_Logotipo/Recurso 24@4x.png",
+    "bytes": 21332,
+    "sha256": "51a43822fd83e4e026af3090ae9867b839e1940b6a8886470c0d1917fcc96a02",
+    "width": 680,
+    "height": 150,
+    "mode": "RGBA",
+    "image_index": 31
+  },
+  {
+    "path": "02_Logotipo/Recurso 2@4x.png",
+    "bytes": 6624,
+    "sha256": "d9ed586c29686a121fb2689c638cab3644330e5b8d0da5000df33b0a0fb16b2b",
+    "width": 146,
+    "height": 179,
+    "mode": "RGBA",
+    "image_index": 32
+  },
+  {
+    "path": "02_Logotipo/Recurso 3@4x.png",
+    "bytes": 21433,
+    "sha256": "bf00ab39858b5a1fbe860e1000db9503eb6861fe0dc2a6ecb88a52a91ec9571a",
+    "width": 679,
+    "height": 149,
+    "mode": "RGBA",
+    "image_index": 33
+  },
+  {
+    "path": "02_Logotipo/Recurso 4@4x.png",
+    "bytes": 6708,
+    "sha256": "7e57cdc24933a4a8c10772e48d3efe0fc953f428e35057f22000bfd20d4e9549",
+    "width": 146,
+    "height": 178,
+    "mode": "RGBA",
+    "image_index": 34
+  },
+  {
+    "path": "02_Logotipo/Recurso 5@4x.png",
+    "bytes": 21629,
+    "sha256": "ec9203c06a2122ba1f36143f5be777ea9563b26c977baf8651702953df11ae18",
+    "width": 680,
+    "height": 149,
+    "mode": "RGBA",
+    "image_index": 35
+  },
+  {
+    "path": "02_Logotipo/Recurso 6@4x.png",
+    "bytes": 6613,
+    "sha256": "e338c933acda06e22e1cc4cc2c367e79eda25313606a1eee83d04a768a190c9d",
+    "width": 146,
+    "height": 179,
+    "mode": "RGBA",
+    "image_index": 36
+  },
+  {
+    "path": "02_Logotipo/Recurso 7@4x.png",
+    "bytes": 21353,
+    "sha256": "c64a6f2cb6fe75c03fe400a7473059b9d9c7ca4075d95730f9649cdcd6bdf708",
+    "width": 679,
+    "height": 149,
+    "mode": "RGBA",
+    "image_index": 37
+  },
+  {
+    "path": "02_Logotipo/Recurso 8@4x.png",
+    "bytes": 6581,
+    "sha256": "812834b6ee7503c5491e918cc0ca5df5cef54ff20e328e3979eaf1d86e927aea",
+    "width": 146,
+    "height": 178,
+    "mode": "RGBA",
+    "image_index": 38
+  },
+  {
+    "path": "02_Logotipo/Recurso 9@4x.png",
+    "bytes": 21670,
+    "sha256": "b4cbd57b883fa8e6ca0904ba07bf856b3378dde666086c51e9dd1edc870e6fa4",
+    "width": 679,
+    "height": 149,
+    "mode": "RGBA",
+    "image_index": 39
+  },
+  {
+    "path": "03_Elementos/Info de paleta de color.pdf",
+    "bytes": 489553,
+    "sha256": "c51f38ad7c5b1c9ec2bbe79442c0dd545af9093b44f85142a1171e1830355510",
+    "pages": 1
+  },
+  {
+    "path": "03_Elementos/mieszkanie9.otf",
+    "bytes": 370776,
+    "sha256": "c4b592f1a9bfaee634786ac64c954908e60d017c46e35cb5f8afba83cfbb24ee"
+  },
+  {
+    "path": "04_Recursos/1. Fonts utilizadas en la revista.docx",
+    "bytes": 7191,
+    "sha256": "cbc8a0202f5244e24d591db7bc19d31d18739679fadd73a62150cee046ab141e"
+  },
+  {
+    "path": "04_Recursos/1039979738941096159.jpg",
+    "bytes": 16372,
+    "sha256": "34c58391c65f2fa41af0fd11e165ac1757648faf8ec4d96b694a9a678dfc91e4",
+    "width": 610,
+    "height": 610,
+    "mode": "RGB",
+    "image_index": 40
+  },
+  {
+    "path": "04_Recursos/1080301029359168295.jpg",
+    "bytes": 27961,
+    "sha256": "618540730b51da27d2ac57109ed1ec6795c8f50a1f61a22f024cca27a882f758",
+    "width": 406,
+    "height": 612,
+    "mode": "RGB",
+    "image_index": 41
+  },
+  {
+    "path": "04_Recursos/10907224093315233.jpg",
+    "bytes": 26731,
+    "sha256": "202e3a5ca3f7129819a2b798901f386245c8d3ae9b8838316e3a388d27bc1ef7",
+    "width": 735,
+    "height": 698,
+    "mode": "RGB",
+    "image_index": 42
+  },
+  {
+    "path": "04_Recursos/114278909290301640.jpg",
+    "bytes": 94365,
+    "sha256": "0de9810f7e079c4b61b85407926cc63fb04f71917a2ca7e8994b2eed38066bec",
+    "width": 736,
+    "height": 785,
+    "mode": "RGB",
+    "image_index": 43
+  },
+  {
+    "path": "04_Recursos/133911788926992171.jpg",
+    "bytes": 11434,
+    "sha256": "16259baefe11a630163d8970dbad423b2d5ea918f6f9fa04ec5a9627b0ed9b51",
+    "width": 612,
+    "height": 452,
+    "mode": "RGB",
+    "image_index": 44
+  },
+  {
+    "path": "04_Recursos/14003448838317823.jpg",
+    "bytes": 42938,
+    "sha256": "d92b593d1c22398fce77b8b513f962bd7313ebb4b3f2f9902409779dec9d2f77",
+    "width": 675,
+    "height": 1200,
+    "mode": "RGB",
+    "image_index": 45
+  },
+  {
+    "path": "04_Recursos/17310779815153143.jpg",
+    "bytes": 17782,
+    "sha256": "9a2c95cf5f8666e22938fde44ef9adb0b3009baa92b4b805b88cbb0449f8abce",
+    "width": 736,
+    "height": 1308,
+    "mode": "RGB",
+    "image_index": 46
+  },
+  {
+    "path": "04_Recursos/18436679719547944.jpg",
+    "bytes": 20508,
+    "sha256": "3b29895db35877f63d7325a3ed27d4f5014a1d64d76fb159e76e8f69decc6969",
+    "width": 736,
+    "height": 736,
+    "mode": "RGB",
+    "image_index": 47
+  },
+  {
+    "path": "04_Recursos/2674081026014155.jpg",
+    "bytes": 39447,
+    "sha256": "2a09e8340cac3847d5013ca1ea36c6d77a6bf3d8e9030e03c473ede514aac4b9",
+    "width": 474,
+    "height": 631,
+    "mode": "RGB",
+    "image_index": 48
+  },
+  {
+    "path": "04_Recursos/30680841207979243.jpg",
+    "bytes": 55338,
+    "sha256": "c693bb43a348b848856486fcd82769f937cd1d4cd5340acbf3630ff5d994eef6",
+    "width": 736,
+    "height": 1308,
+    "mode": "RGB",
+    "image_index": 49
+  },
+  {
+    "path": "04_Recursos/328973947803272123.jpg",
+    "bytes": 17710,
+    "sha256": "6880490ebfa3cc02dae0393fab554c5ae2f26cc3d3b937f14db57e4e8dc6160f",
+    "width": 736,
+    "height": 1308,
+    "mode": "RGB",
+    "image_index": 50
+  },
+  {
+    "path": "04_Recursos/36591815718265483.jpg",
+    "bytes": 26594,
+    "sha256": "8273c1353dd7b3c187797cf90fc15409cd49401f3aed0d5f4cc899859f877da8",
+    "width": 736,
+    "height": 736,
+    "mode": "RGB",
+    "image_index": 51
+  },
+  {
+    "path": "04_Recursos/44402746323824318.jpg",
+    "bytes": 20832,
+    "sha256": "fda85eb588cb0a524ab1251dc9344a1e39eb09100216c7b3ceed1e230ecba2f6",
+    "width": 675,
+    "height": 1200,
+    "mode": "RGB",
+    "image_index": 52
+  },
+  {
+    "path": "04_Recursos/628fbf62-a5fd-4052-971a-bf25f6f4b106.png",
+    "bytes": 746407,
+    "sha256": "2f77fc07994e8c057d1d2778bcbdf2565346a9c3f6f2065691ab607790fd8a75",
+    "width": 675,
+    "height": 1200,
+    "mode": "RGBA",
+    "image_index": 53
+  },
+  {
+    "path": "04_Recursos/665336544993526772.jpg",
+    "bytes": 9382,
+    "sha256": "a06dbda3a71172ea52cf6214240ba73ebc75ac2170a3ff6993f9a5afdfc8558f",
+    "width": 736,
+    "height": 736,
+    "mode": "RGB",
+    "image_index": 54
+  },
+  {
+    "path": "04_Recursos/6825836930466509.jpg",
+    "bytes": 72972,
+    "sha256": "b0a738d34d28c0bdc4a5638aa9deb90f45c506e5e1df4be6241d4e31151de21e",
+    "width": 736,
+    "height": 1308,
+    "mode": "RGB",
+    "image_index": 55
+  },
+  {
+    "path": "04_Recursos/748301294391245241.jpg",
+    "bytes": 52151,
+    "sha256": "81fde6319b6c2c426de01a2087ae75d8a5f1c4a0da2060ed9dd96375805b42eb",
+    "width": 675,
+    "height": 1200,
+    "mode": "RGB",
+    "image_index": 56
+  },
+  {
+    "path": "04_Recursos/7881368095626315.jpg",
+    "bytes": 16663,
+    "sha256": "9edf8396824fcc7f006a9c012669e203c7098f4db4c1db43481bd2cd153ec596",
+    "width": 600,
+    "height": 600,
+    "mode": "RGB",
+    "image_index": 57
+  },
+  {
+    "path": "04_Recursos/799529740143062232.jpg",
+    "bytes": 32941,
+    "sha256": "c31fc6f91f31db3f06b2a4e1be6c1a0ee6bddc2e76e66bc4e41ccb113b6c5a88",
+    "width": 736,
+    "height": 981,
+    "mode": "RGB",
+    "image_index": 58
+  },
+  {
+    "path": "04_Recursos/96405248269809783.jpg",
+    "bytes": 94388,
+    "sha256": "eb485ca5df50c2172a2b81b9b94405a7b52918d5a7351ff60101bf573599e1a2",
+    "width": 736,
+    "height": 1308,
+    "mode": "RGB",
+    "image_index": 59
+  },
+  {
+    "path": "04_Recursos/ChatGPT Image 5 jul 2026, 03_30_44 p.m..png",
+    "bytes": 2612576,
+    "sha256": "6107bba2934c84c17176b563eb3c547902c99c6deec136443c95aeceb17af92f",
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "image_index": 60
+  },
+  {
+    "path": "04_Recursos/ChatGPT Image 5 jul 2026, 04_26_25 p.m..png",
+    "bytes": 2164523,
+    "sha256": "557c5b9cf02bd9066ab61c61c82a8d9c732d7f1578c2d84fb842ff8e42fd4ef9",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "image_index": 61
+  },
+  {
+    "path": "04_Recursos/ChatGPT Image 6 jul 2026, 07_21_43 p.m..png",
+    "bytes": 2114560,
+    "sha256": "25cf1180c48e1e15284177d398bee9a3314f06e277ec6b0ed5d89f7c76f39040",
+    "width": 1024,
+    "height": 1536,
+    "mode": "RGBA",
+    "image_index": 62
+  },
+  {
+    "path": "04_Recursos/Classic navy and red seamless plaid design 🪡.jpg",
+    "bytes": 263193,
+    "sha256": "a0f471b22054cc9caaedd7cf9189267118d4e4d67b35c04ec9e33c8730bbfd6c",
+    "width": 736,
+    "height": 1104,
+    "mode": "RGB",
+    "image_index": 63
+  },
+  {
+    "path": "04_Recursos/Clips 2,5cm Azul - 100 Unidades.jpg",
+    "bytes": 5997,
+    "sha256": "5f7557f9a90729a266f8085e0cfd4c72f6c57dff06261510c5aa73843ac39e06",
+    "width": 500,
+    "height": 500,
+    "mode": "RGB",
+    "image_index": 64
+  },
+  {
+    "path": "04_Recursos/descarga (12).jpg",
+    "bytes": 77198,
+    "sha256": "8b0337ab0556756ab78bcd45e292a99f5026028c34d3f31bf20916d1efc3b614",
+    "width": 736,
+    "height": 1308,
+    "mode": "RGB",
+    "image_index": 65
+  },
+  {
+    "path": "04_Recursos/descarga (13).jpg",
+    "bytes": 193690,
+    "sha256": "05050cd854f65b12e00d9e036c974dd01937cd2fe273ad8f547cbaa2f670b3f2",
+    "width": 675,
+    "height": 1200,
+    "mode": "RGB",
+    "image_index": 66
+  },
+  {
+    "path": "04_Recursos/descarga (16).jpg",
+    "bytes": 31383,
+    "sha256": "1c3730848b68a20646e7b96a47166372f35832c7f690ffad8c4fdd63e5ae246a",
+    "width": 627,
+    "height": 468,
+    "mode": "RGB",
+    "image_index": 67
+  },
+  {
+    "path": "04_Recursos/descarga (17).jpg",
+    "bytes": 27475,
+    "sha256": "7035f33e5971056cebfb1d1e57db58e1d2b62a415e84615a72f5f567098b0238",
+    "width": 736,
+    "height": 1237,
+    "mode": "RGB",
+    "image_index": 68
+  },
+  {
+    "path": "04_Recursos/Diseño sin título (14).png",
+    "bytes": 360861,
+    "sha256": "5845dda0f75fe90b01fa0588d78e312bf0c69bfbc8dc6f215a41276f7a2d6c34",
+    "width": 669,
+    "height": 736,
+    "mode": "RGBA",
+    "image_index": 69
+  },
+  {
+    "path": "04_Recursos/estampillas.ai",
+    "bytes": 3561472,
+    "sha256": "0e78f3c13ed8288bac16036539fbae69f35110129e23a4a057bb71697581499f"
+  },
+  {
+    "path": "04_Recursos/hi.jpg",
+    "bytes": 33769,
+    "sha256": "f07ecd59462ee1c6d9b9b222a70f0ec17c7aa1c4a7f1b5570981b00ac51f4a87",
+    "width": 736,
+    "height": 736,
+    "mode": "RGB",
+    "image_index": 70
+  },
+  {
+    "path": "04_Recursos/Lazos azul navy.jpg",
+    "bytes": 14593,
+    "sha256": "8d184db52e9f32a730cc559f6fe39e4a27fae8edb02552ca4d018b60d9785642",
+    "width": 735,
+    "height": 490,
+    "mode": "RGB",
+    "image_index": 71
+  },
+  {
+    "path": "04_Recursos/pookie 🎀.jpg",
+    "bytes": 17984,
+    "sha256": "470d18154b939adbf3ab0443748dc11d2129eda01772a44e9140c8f4bf868538",
+    "width": 736,
+    "height": 712,
+    "mode": "RGB",
+    "image_index": 72
+  },
+  {
+    "path": "04_Recursos/Sin título-2-01.png",
+    "bytes": 260461,
+    "sha256": "89f3d4aabdc677d72f55e95beaacd54b5dd8b23d89243da6a051fd5c56d064d4",
+    "width": 4500,
+    "height": 4500,
+    "mode": "RGBA",
+    "image_index": 73
+  },
+  {
+    "path": "04_Recursos/Sin título-2-02.png",
+    "bytes": 141262,
+    "sha256": "9c757a202d20cb851066c42b644c823fc041d5402c2570223c3e2ffa281216c9",
+    "width": 4500,
+    "height": 4500,
+    "mode": "RGBA",
+    "image_index": 74
+  },
+  {
+    "path": "04_Recursos/Sin título-2-03.png",
+    "bytes": 139050,
+    "sha256": "b18d0c4356fc41079e248c26a2202b5c513235cc9d4fdf7164943ce353275fbe",
+    "width": 4500,
+    "height": 4500,
+    "mode": "RGBA",
+    "image_index": 75
+  },
+  {
+    "path": "04_Recursos/Стікер.jpg",
+    "bytes": 17343,
+    "sha256": "3934e7fd42671ecd76a2e0251b7c447fcc12ab6787de6fc98c2fdf5a13d00732",
+    "width": 736,
+    "height": 736,
+    "mode": "RGB",
+    "image_index": 76
+  },
+  {
+    "path": "04_Recursos/꒰ა ⑅ ໒꒱.jpg",
+    "bytes": 155041,
+    "sha256": "efcbb4ae11a35e23a4302e0ac9bb5708325d9e34b28c53a6cf3da7d0318ac42b",
+    "width": 736,
+    "height": 736,
+    "mode": "RGB",
+    "image_index": 77
+  },
+  {
+    "path": "05_Revista/Paginas Qimera.pdf",
+    "bytes": 298524478,
+    "sha256": "80484b2a247f757465655dd0a1e774fd6402f3e13bf979763f60421e8abdf794",
+    "pages": 68
+  },
+  {
+    "path": "05_Revista/Portada y contra + Indice y Final.pdf",
+    "bytes": 15454842,
+    "sha256": "dba8c080252c9e485dfb545de8e355b0d30e3c4fd3ed576bd619b44128017748",
+    "pages": 2
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04481.jpg",
+    "bytes": 414817,
+    "sha256": "81dfff9e6fdec0b21d513ef9f33c72c3fd3dc562e74ad2f231377ae8136049ec",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 78
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04484.jpg",
+    "bytes": 425474,
+    "sha256": "ed8ae561a6f5d6ee328a49008cc7ec4e5257e6d84ded8307008b1a9e85db220a",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 79
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04492.jpg",
+    "bytes": 553833,
+    "sha256": "717ae31041f1296a49dc4491575dc03ae5b7de52bf1986140de82f12c83b3e10",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 80
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04493.jpg",
+    "bytes": 676617,
+    "sha256": "6ce89e0eae869d102b79567f5481832dd6efeb683bc6e9275bbf292fbdfb3055",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 81
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04494.jpg",
+    "bytes": 539547,
+    "sha256": "e95103903f6a38d50763f2d2a0001491e5f69efbe12b51173f46174baa6a4521",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 82
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04497.jpg",
+    "bytes": 630012,
+    "sha256": "48a15c6978e11b2a184476061db1c87fac925b26381ec9cda030e0f496c043fe",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 83
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04506.jpg",
+    "bytes": 535588,
+    "sha256": "36b4c55dfebf03136804c85ae5defb4530197529bcfd053f90eb2809e4c02e90",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 84
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04508.jpg",
+    "bytes": 521118,
+    "sha256": "7f8e28f73dc1d67ffe96fa8e9f4083597e30240ea80600c39328ac3262a6f653",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 85
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04512.jpg",
+    "bytes": 706360,
+    "sha256": "defc2feddb13901c30bc720a3a8fd44d5b0c0f4ffa09a3f212e15580ad70e8b0",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 86
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04513.jpg",
+    "bytes": 678391,
+    "sha256": "8bbb326282ff90ffa7d6becfa761872450fa1f28fcbc04c6329f9a89de07b0e0",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 87
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04518.jpg",
+    "bytes": 510560,
+    "sha256": "a05b2b53d63ca9a75e9daa3c12adb3ce5accc325078b52d348f84062f3c8e119",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 88
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04519.jpg",
+    "bytes": 423612,
+    "sha256": "71e804164154eef2a6f1c6d5adf6e7abcba7537fbac857a1c47550db1b6d5bce",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 89
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04524.jpg",
+    "bytes": 394583,
+    "sha256": "28bde95a1f662e13d85b3ad5367014c46ff6b5aa1b44fab06e30047e5711a39e",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 90
+  },
+  {
+    "path": "06_Fotos/Babyangel/DSC04530.jpg",
+    "bytes": 372276,
+    "sha256": "6169b906a8d1a0bcec2eb7e089a8dc39c37113ecfdd93b0a11132221d99ad1e0",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 91
+  },
+  {
+    "path": "06_Fotos/Babyangel x Malvidal/DSC04578.jpg",
+    "bytes": 562919,
+    "sha256": "0e584e905dfa3db9cefb55626f9b7bfedbe1340d4b193e0bf7e669f223892c40",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 92
+  },
+  {
+    "path": "06_Fotos/Babyangel x Malvidal/DSC04583.jpg",
+    "bytes": 568871,
+    "sha256": "208c4ab5b51147377a009a58c36d8eab6a659df6d13b281509e74d533656c50a",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 93
+  },
+  {
+    "path": "06_Fotos/Babyangel x Malvidal/DSC04584.jpg",
+    "bytes": 550128,
+    "sha256": "e95de8466f090629f9d87b0baf5a44bd9ba7a92dfa88a558f9bbcc11f505d97a",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 94
+  },
+  {
+    "path": "06_Fotos/Babyangel x Malvidal/DSC04586.jpg",
+    "bytes": 565447,
+    "sha256": "04a94795065e31bd7220482158e8074e746fd62a0c2cbb86276d95c2246987af",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 95
+  },
+  {
+    "path": "06_Fotos/Babyangel x Malvidal/DSC04588.jpg",
+    "bytes": 425006,
+    "sha256": "7be86c02082d95451fd0e6f2a796758cacb4ecd9057e1898b0e58b73e9087f8a",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 96
+  },
+  {
+    "path": "06_Fotos/Babyangel x Malvidal/DSC04592.jpg",
+    "bytes": 548342,
+    "sha256": "44804cc6c7513d5df95b26eb4230e801be3e52fb8a694e26dba7184493b163e9",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 97
+  },
+  {
+    "path": "06_Fotos/Babyangel x Malvidal/DSC04595.jpg",
+    "bytes": 550759,
+    "sha256": "4c2e2d7a2438f22eead9d53f08ed734bfcb6caded1a7cfea6770b49095fef732",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 98
+  },
+  {
+    "path": "06_Fotos/Babyangel x Malvidal/DSC04603.jpg",
+    "bytes": 550698,
+    "sha256": "59224663879d0c9cb5b79c023a640f61c8a3699de8aa1ef5f0d2c5b10efa3986",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 99
+  },
+  {
+    "path": "06_Fotos/Babyangel x Malvidal/DSC04607.jpg",
+    "bytes": 608332,
+    "sha256": "9a0d6cf2c0a5bc53cd09578c15e9f3a8a04a66944cc3803cee1b623c33dba782",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 100
+  },
+  {
+    "path": "06_Fotos/Babyangel x Malvidal/DSC04611.jpg",
+    "bytes": 645323,
+    "sha256": "4cfeaea90b95eaabd9d772ecaa2c2e0e1262f61c7422a0f6ff92d2ee6578a562",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 101
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01037.jpg",
+    "bytes": 262926,
+    "sha256": "4ba2a1097d859c642157fe2c4371f10413b4ecbc68f531767a08333ed22148a5",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 102
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01042.jpg",
+    "bytes": 331548,
+    "sha256": "03f73b75b5915615a7e2160ccb86f39ac65f5d5ac4e68c52cb621dbedec19466",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 103
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01045.jpg",
+    "bytes": 277105,
+    "sha256": "d1faaddee8a4f8184e0dd49d61a2ae3575370b88fecadc464caffcf56219620d",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 104
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01052.jpg",
+    "bytes": 276885,
+    "sha256": "31c15614cff36a6dce16d329ad15b8d79981189a98a1d5f5e2cbd48fb6a7afdc",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 105
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01059.jpg",
+    "bytes": 311495,
+    "sha256": "592d79ddbe9eb93cac0e1f1f96ae6082688affb13a5558eef7d9d5ca8d9c4b18",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 106
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01063.jpg",
+    "bytes": 368231,
+    "sha256": "2be39b1b55554ba33649c071438fa91a82737e3e4e98125b10a181bada38c716",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 107
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01067.jpg",
+    "bytes": 315836,
+    "sha256": "935abae922a8ee5536907e5ccd8a8a66b3342eb197efe860008226b27f29b283",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 108
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01085.jpg",
+    "bytes": 319050,
+    "sha256": "18e534652d9aee169762beef0c4bb914f9cdce00a774cdf3f44da411965f7187",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 109
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01093.jpg",
+    "bytes": 221356,
+    "sha256": "eb4da1163e667c5ba858ff43d7ddd0231720ce5bb821054cd36f939ddc83665a",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 110
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01110.jpg",
+    "bytes": 250620,
+    "sha256": "a2136243d61147b2bfc0e2799a80de4619007401d93bbc03c9541bc1e0c13f0a",
+    "width": 1410,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 111
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01125.jpg",
+    "bytes": 319250,
+    "sha256": "def3e614d79c96e1077231d676edc72c6151777c0918f18c492c01733a9bb70b",
+    "width": 2048,
+    "height": 1570,
+    "mode": "RGB",
+    "image_index": 112
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01154.jpg",
+    "bytes": 285276,
+    "sha256": "80c44b061eaa12ca9f06e69abdf456a54a36066192eff7ff3491c4d62911e660",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 113
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01161.jpg",
+    "bytes": 251926,
+    "sha256": "2a30e1fe0deb6a4dc4c6ae3faa6c9c27ec3318d285641019ad7de5e2e1bd58c1",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 114
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01170.jpg",
+    "bytes": 247317,
+    "sha256": "024bc3eb33657c68ef2c6c8d1ea73ce25faed14c372b7cb71084398330df740f",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 115
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01174.jpg",
+    "bytes": 234200,
+    "sha256": "ed53784a13119d5d2fd99d747b36129a4e6bc990149f969a80d12e0fb5eccdb4",
+    "width": 2048,
+    "height": 1322,
+    "mode": "RGB",
+    "image_index": 116
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01193.jpg",
+    "bytes": 275547,
+    "sha256": "1d5b4c78ea002d3fe310b3d02284e7f1c58a2341fb4c7cdb896efab9228d9eaf",
+    "width": 2048,
+    "height": 1157,
+    "mode": "RGB",
+    "image_index": 117
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01232.jpg",
+    "bytes": 280546,
+    "sha256": "82bb72fc6a844058e831f0e36af7785cd2350f0491043580da20ac7d06485bce",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 118
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01236.jpg",
+    "bytes": 370626,
+    "sha256": "9c8726fb16223109dfe167ffed3102bf9073b1ac78a8ae8029bf5c5f57674a14",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 119
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01239.jpg",
+    "bytes": 410037,
+    "sha256": "4b4d54fe0f0ea95cd5bdffa45c21d1f9478edb3a57f7da05282606761a6318c9",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 120
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01241.jpg",
+    "bytes": 403606,
+    "sha256": "91492be3d454b93dcce49cdf93282a0fd9402fb6ddf817b3c2ede8b5fe4e3d24",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 121
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01253.jpg",
+    "bytes": 323597,
+    "sha256": "8894a111eec04b141b077b2101ff45ab1913ca8c2f4eb830fe64dfe5d95fe712",
+    "width": 2048,
+    "height": 1198,
+    "mode": "RGB",
+    "image_index": 122
+  },
+  {
+    "path": "06_Fotos/La mestiza/DSC01272.jpg",
+    "bytes": 323835,
+    "sha256": "62f8d3f347bfa0c36c76a6f92beb7b8dc0449e11ec133164199c9e1245865037",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 123
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04618.jpeg",
+    "bytes": 433517,
+    "sha256": "bd5a6fab61fb5a8e5c0a967bdf686266546e37bbb04a3b3b3105a4782a9e6948",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 124
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04628.jpeg",
+    "bytes": 417747,
+    "sha256": "173341ec34e65bd919b9f3118da49abd1bea61904c99591c71c0c87a3279e00e",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 125
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04637.jpeg",
+    "bytes": 607378,
+    "sha256": "7ea5896caacea2782cb3ebd6db2a0567b7603c266418e1423f879da9db9aa8b8",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 126
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04650.jpeg",
+    "bytes": 588520,
+    "sha256": "91487fb4c64835f3ebb6be6c6ac445060df0f817207b90704b98102c6265c649",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 127
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04656.jpeg",
+    "bytes": 404344,
+    "sha256": "f6102feaa33199bf6cd199c3e14286be5885b318595745ef20fea7699eb1ca02",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 128
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04657.jpeg",
+    "bytes": 381045,
+    "sha256": "8416240500ba795beaa263f6a52812c330032faaa677c7ba84c6f16151abdcd9",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 129
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04668.jpeg",
+    "bytes": 479923,
+    "sha256": "f23e40519597173486b6d612e4a2f991310bd295ad3b81de1e843c9a9aa3521e",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 130
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04674.jpeg",
+    "bytes": 439683,
+    "sha256": "ec86bf90b8b6f18051419284f8c85638a9738fe41ce1954a3c01749836cc58b7",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 131
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04675.jpeg",
+    "bytes": 497783,
+    "sha256": "b1f754df612a84d3a60e42af331d3ec85be7ff85293481c25d5b11c514765a08",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 132
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04681.jpeg",
+    "bytes": 575543,
+    "sha256": "505b55e156bd50496db3adbade443b89ffb5195e2748aa7872d6311078de9150",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 133
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04690.jpeg",
+    "bytes": 542535,
+    "sha256": "8338949503361b443ad1d5e8f68064299ff8ee4d7ed073d815989442fe2ac2e6",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 134
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04698.jpeg",
+    "bytes": 466594,
+    "sha256": "cbf52d5a5b9d9e4f8c4e60fecae96c8ee898c411b217433f42e2c08abda9982c",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 135
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04701.jpeg",
+    "bytes": 405660,
+    "sha256": "0a227a43be25bedea21c2d82e9835456d2e39d5db47afaff9381e73a7772b7ef",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 136
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04705.jpeg",
+    "bytes": 481205,
+    "sha256": "88622a2ac518e08c572e745115abc15d2f55378465b407c10af2253bc757cf4a",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 137
+  },
+  {
+    "path": "06_Fotos/Mal.vidal/DSC04710.jpeg",
+    "bytes": 458403,
+    "sha256": "a4e92bef0b231c39f5748f904a158bed665c920e2118f192912bf3a6d97c5a99",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 138
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01272.jpg",
+    "bytes": 323835,
+    "sha256": "0b3fb0c497b3e4867833462cad85ab78f4a2e6cb041446a0f6cbc9aa2c54513b",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 139
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01338.jpg",
+    "bytes": 410905,
+    "sha256": "0b599ad433aeb4ad01d2962dcdd8e2639d3bf82e6ebab7c30289244bbc493330",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 140
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01348.jpg",
+    "bytes": 243462,
+    "sha256": "5adee745570a64d02a39b7cb86268e92af119450291ede39b955dca9a7966b1b",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 141
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01356.jpg",
+    "bytes": 282480,
+    "sha256": "cc9e1d8a535ebbeccd87a752d326ea9c8ef5342692ac25800e2c3f7a64503ac4",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 142
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01359.jpg",
+    "bytes": 340191,
+    "sha256": "44f43f0c4073650829d49f06909d531413115355afb57b544b2f4361e8d77138",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 143
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01370.jpg",
+    "bytes": 340314,
+    "sha256": "74966af45dbc33111df2adc967fffc8cb1a42ff2054ae0320be7e62261ad2d4b",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 144
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01385.jpg",
+    "bytes": 343887,
+    "sha256": "695a85c0216e5fd388736ebc904f5091873f6e70ad6c867f5526d3556ad5d0e5",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 145
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01386.jpg",
+    "bytes": 304465,
+    "sha256": "3a23cb52c2c1664043381ce73011afe23ef838a66b85982d6c03b617ac37db8c",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 146
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01391.jpg",
+    "bytes": 341804,
+    "sha256": "778b083ac9b29d76075384cbb5d15a7dd1c0bc891f87fbb27587608c8a29e7a7",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 147
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01434.jpg",
+    "bytes": 350870,
+    "sha256": "b180703c7b30a84409bafc4d879df557ae9bc7adb0c3838f6b7d9c72b88e6ff3",
+    "width": 1330,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 148
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01441.jpg",
+    "bytes": 622987,
+    "sha256": "36af221a0130e045b0b8e1001dbaf99696bb730c35e7aa8e758e350978592a0b",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 149
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01446.jpg",
+    "bytes": 287853,
+    "sha256": "08067de29096ae8cb6a107fe63313b2b016a08ac1e1d3073d9aeac2e0c4b7c79",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 150
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01457.jpg",
+    "bytes": 315182,
+    "sha256": "bd279825a3bd0b71048f6483189d42e29ae585291d55ac81858e9a5bb28f27cf",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 151
+  },
+  {
+    "path": "06_Fotos/MiauMiau/DSC01464.jpg",
+    "bytes": 357869,
+    "sha256": "a5b9613a36bbede9735d15fa42eda288897f2c42efdaee6c50798f74ca9baaec",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 152
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC00596.jpg",
+    "bytes": 685507,
+    "sha256": "c5980f7f9b60f27fe85f26867a455df49827a9174f39d0333798aee87223c1e4",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 153
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC00619.jpg",
+    "bytes": 754613,
+    "sha256": "26811d8da0773ad0525721ffe0d5be85de147ac7bd33d2a9edff61a254e15b9c",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 154
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC00630.jpg",
+    "bytes": 515581,
+    "sha256": "288d9740f1cdb0c1b3514ed5372beec7160e0f9a123a649b5591774a6868c34e",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 155
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC00632.jpg",
+    "bytes": 603005,
+    "sha256": "f77db3234c9597b59ddc774f5fa894e41f3fb378de0f2b60d22c64acd1c7ddcd",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 156
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC00634.jpg",
+    "bytes": 717720,
+    "sha256": "a6de1910e39a3dd6902d48498b06de18a484568073f3ed84f8929859ba9d557f",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 157
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC00636.jpg",
+    "bytes": 509325,
+    "sha256": "fb15dd514fe627a1f30946c1d98e7b1e9267a69fcaccb405ab2d6f29b681f13e",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 158
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC00674.JPEG",
+    "bytes": 4816896,
+    "sha256": "ef8d5f46762622a512f2330ec4285536217771068e14f4be23506c6a8e33d45f",
+    "width": 6000,
+    "height": 3376,
+    "mode": "RGB",
+    "image_index": 159
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC00679.JPEG",
+    "bytes": 5537792,
+    "sha256": "c2572be388d801d33061386009e2347c2d35750b8f8a32912c66fda20e5c0a3a",
+    "width": 6000,
+    "height": 3376,
+    "mode": "RGB",
+    "image_index": 160
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC00689.JPEG",
+    "bytes": 5210112,
+    "sha256": "ee2314981cdf9b4c78b932418fca933fca48b5f8044b7d40de07201bbab5a326",
+    "width": 6000,
+    "height": 3376,
+    "mode": "RGB",
+    "image_index": 161
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC04840.jpg",
+    "bytes": 853348,
+    "sha256": "9696626edbd5569ffeb926575531161b3366060f53977861d91bd0570be87b8b",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 162
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC04853.jpg",
+    "bytes": 863999,
+    "sha256": "9546bd35f45c88ee23a086c494aa7968071e0f82299b8d9dccd1c1feb7dd4cce",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 163
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC04944.jpg",
+    "bytes": 880220,
+    "sha256": "4062c334f5419bad11971b064a9d332fb8f818c62c5751b1270b379e34eae5b9",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 164
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/DSC04969.jpg",
+    "bytes": 939876,
+    "sha256": "d3b87f10af905131b627033d4939f36345a72e94454bb9643772ac329c50929b",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 165
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/IMG_6592.jpg",
+    "bytes": 678705,
+    "sha256": "274b68eeb962b92493170de8d27aabf58ac23c152b92d9cfd796c24f9737bab9",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 166
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/IMG_6604.jpg",
+    "bytes": 624505,
+    "sha256": "045c4d88c7941cd938c47ee177dcc16992fb5bdc302a32c3683601de071353b9",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 167
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/IMG_6605.jpg",
+    "bytes": 683332,
+    "sha256": "3734f314503410451168723e39e68b6b9a9cbd458d21a3bfa5b8f2abd6369f67",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 168
+  },
+  {
+    "path": "06_Fotos/Persona-Objeto/IMG_6623.jpg",
+    "bytes": 732302,
+    "sha256": "696546dc6c2f05c971b1c7725d8ab78339d0d28647c57f8b7ccac38b32b45eb2",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 169
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00716.jpg",
+    "bytes": 261111,
+    "sha256": "a5ec97cbe7b113e6169ef8bd64e7614090b17022ed5f630dccea7c50999d1492",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 170
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00721.jpg",
+    "bytes": 281101,
+    "sha256": "59da3fa4b2c60f4fd876ee83f4f30272ec79f0f90f98e21b9a2b118ec19b7d09",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 171
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00732.jpg",
+    "bytes": 306282,
+    "sha256": "16f14c02ac872539939bed9e212f6a92eee68b91ff09f38a6fcc9225c78cb7a2",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 172
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00740.jpg",
+    "bytes": 380474,
+    "sha256": "0c1cc6569c51a244f49eeb30e1d7c8b922540692a14d972971fbe343723419ff",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 173
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00748.jpg",
+    "bytes": 347826,
+    "sha256": "e173f218685bbd323662fd500f751db822ff7158bde4584545aa301b83094f3d",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 174
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00758.jpg",
+    "bytes": 240021,
+    "sha256": "85f1cf0a6f7f6bc0413ad1b5f535a9c3c17995919e64861dd44732d92cf47a52",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 175
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00773.jpg",
+    "bytes": 227379,
+    "sha256": "d608c41121e380e845469055da80320ffe1d15f9cc3c692edf00f1614429d6b2",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 176
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00782.jpg",
+    "bytes": 299894,
+    "sha256": "9875314e841c380537ae0ee3614ab7bd8a0d46cf133951d808a56d9f949ea3a9",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 177
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00789.jpg",
+    "bytes": 327372,
+    "sha256": "f126f019b5a4fe1237221fd2f3760cb902b967e874d373ebb792c79bd29e3339",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 178
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00794.jpg",
+    "bytes": 263561,
+    "sha256": "606d1fcfa205159b91563fc3ae2fbfe96440736ccd2c50676d28e3c6c77793ea",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 179
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00803.jpg",
+    "bytes": 384001,
+    "sha256": "1df4d918159f2f7b8f591f152b09e8d7b47eba0efc23f5a4d2bc4a06d2a08254",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 180
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00813.jpg",
+    "bytes": 237800,
+    "sha256": "5410ac41b5efdcba97f3d2369010a62e46a146a1dd4a7e978417241fdcf3e5bb",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 181
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00825.jpg",
+    "bytes": 486626,
+    "sha256": "af021794c124e89782250d1d23a39a174e5cc51c8b9e0c8767507ae080fc7a6b",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 182
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00836.jpg",
+    "bytes": 485196,
+    "sha256": "7de0bb0c5d9884505a3e9aaf06ae010bf39a0bd953d1f580025bab508b234c93",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 183
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00844.jpg",
+    "bytes": 469012,
+    "sha256": "35d38730af11e0a88df1acb0264812ac6f194d228cbc6f2290dc4d16cb93bd0b",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 184
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00856.jpg",
+    "bytes": 385743,
+    "sha256": "edbfae5ec46291828958b85acf514e30e0293c8891df2d1aba7ed2df01e9019b",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 185
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00867.jpg",
+    "bytes": 489373,
+    "sha256": "ca6a43d0c6fde255c55c9c6b937e54d9d11415b27e684ff5e4848780c0a7ab20",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 186
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00874.jpg",
+    "bytes": 398119,
+    "sha256": "31792ab3c77372887c1009618e60e05cd173e2c2a16ecb170d001d2eb7df6d54",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 187
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00891.jpg",
+    "bytes": 253031,
+    "sha256": "f8bee0f5f08d35e43e3578e8f49fc18ca4fb4c1b72be642ef3fc5115af7aca7a",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 188
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00914.jpg",
+    "bytes": 430105,
+    "sha256": "ec3d49ea03c1a5ba37ec18e678d825b03dd72f34a38b83ddc7a57f995dbb68d0",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 189
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00920.jpg",
+    "bytes": 395115,
+    "sha256": "821314d129a8c63a427229569c672047e04486cd634a0375502bcd3961fbb20e",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 190
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00930.jpg",
+    "bytes": 414142,
+    "sha256": "e3608849e83832d34c3ef9eaae396faa531065b877c2aaa3bb9579eb487cf910",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 191
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00945.jpg",
+    "bytes": 438519,
+    "sha256": "d672764e14985b6de75be33292f5495f9e6e695aff8b476e3c933d0a675d0ced",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 192
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00958.jpg",
+    "bytes": 542904,
+    "sha256": "ee842079ef9b6ba6a9d794105cef9d33210c11af56929c71d9347290441cf5fb",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 193
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00966.jpg",
+    "bytes": 412450,
+    "sha256": "223e3d5d50462c6528245bf2eeae45c1d4d69dc19dd859b7ef4eaac5d75f042b",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 194
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00980.jpg",
+    "bytes": 447474,
+    "sha256": "982456669c41212af897b2bc6e73f011113ad2cc673778cf06f1349961c0a152",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 195
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00986.jpg",
+    "bytes": 368569,
+    "sha256": "63fc2f5aa10846a569cc2d33f92a772f52a7cd1bb0e25faee1caa26197b27f14",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 196
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC00991.jpg",
+    "bytes": 553673,
+    "sha256": "d6af4dfac5d3e417cc1c662034e9c4f7cd5c469facf37a0742ed2c196b59064a",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 197
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC01001.jpg",
+    "bytes": 528390,
+    "sha256": "c01e830c4fd845ef4d6a65f268f1a34c6cde5e80be79139da307cf32208b54f1",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 198
+  },
+  {
+    "path": "06_Fotos/Qimera/DSC01010.jpg",
+    "bytes": 260221,
+    "sha256": "c35fd2d96000717ee8e1b0783df49e7fb9d67501b28958b03668b753380347ae",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 199
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04714.jpg",
+    "bytes": 579754,
+    "sha256": "7ecf668240b06dd7c9ad08aeba18ca3d9ded0c8fa7ae3acc400dd9e97980f7a9",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 200
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04715.jpg",
+    "bytes": 495556,
+    "sha256": "0770fdd82353df8f74993c41962e690103c17a0d60c5ffd91afb2b45a82ca075",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 201
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04722.jpg",
+    "bytes": 467687,
+    "sha256": "c154aab21692917b25e6bc4eadffba69b66deb1c516068378a4ac1f6b84cfb83",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 202
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04728.jpg",
+    "bytes": 478890,
+    "sha256": "15c7e5eb7e923de5b3fd3bf6b25aeeaa06d7cc8dedad7a5a91871b36b7cf4ebe",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 203
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04766.jpg",
+    "bytes": 477256,
+    "sha256": "0e3efbdb7f38828933141c6fc2e395300eac23cbc977c8978c3f0ef556170f1b",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 204
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04767.jpg",
+    "bytes": 404522,
+    "sha256": "7882df8f6f1d586971348d356f22a92479d98b2cd0c615f89defaee1c0fa771a",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 205
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04789.jpg",
+    "bytes": 351381,
+    "sha256": "6e6cd9791762c61064f5c9b24a6caefb844daa7a5aeb22c62e053000c714045e",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 206
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04791.jpg",
+    "bytes": 373710,
+    "sha256": "b380ad67b15b483a88108e4af9975ace0403f0c4de540afdc6a29dbb5f9effb1",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 207
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04803.jpg",
+    "bytes": 537071,
+    "sha256": "9bdf28197c16e9e7924f1bbacb840941e37ff120129b1101b7b154348697a491",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 208
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04809.jpg",
+    "bytes": 417942,
+    "sha256": "63af6705ccfa243b140b1b505feab283d318f0503b192d50cbc2c563eccf7ff6",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 209
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04819.jpg",
+    "bytes": 514404,
+    "sha256": "961c0e297259cd6fd223fb6057cb08694d83dac61040edd850da760b0903b4e6",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 210
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04826.jpg",
+    "bytes": 505904,
+    "sha256": "9ec4b625a38903694150b95f67dd7b85ef17d093694f1c12d9fd3f55fa75f130",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 211
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04834.jpg",
+    "bytes": 457286,
+    "sha256": "a21e7c48746d3b80b12e91d8095f3c979df46aef6cd7ad5c6195b4119c1e7346",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 212
+  },
+  {
+    "path": "06_Fotos/Yui-chan/DSC04836.jpg",
+    "bytes": 680912,
+    "sha256": "6a846acf4b7fd36f2fbb7f0ad8eca65884138a1bae2365d8614178f9b30156ff",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 213
+  },
+  {
+    "path": "07_Coleccion/camisa@4x.png",
+    "bytes": 46090,
+    "sha256": "c86d3bdec6b62b60215bd6673c16db706a1daffc8b1a8b466c41c1eb8a904d3d",
+    "width": 854,
+    "height": 705,
+    "mode": "RGBA",
+    "image_index": 214
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 10@4x.png",
+    "bytes": 423366,
+    "sha256": "755cd41fbdfb53e025b8c03d8aad5f096626b325c34619eec38aa2272f09be77",
+    "width": 914,
+    "height": 1244,
+    "mode": "RGBA",
+    "image_index": 215
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 11@4x.png",
+    "bytes": 67824,
+    "sha256": "64126417df2b3c8e2aafa228bca4e08991311ca757b80a736edf9f78f0c6c379",
+    "width": 400,
+    "height": 543,
+    "mode": "RGBA",
+    "image_index": 216
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 12@4x.png",
+    "bytes": 72105,
+    "sha256": "c9016813a58f7fc3a680564ce06b91e0e3b30f2727329533d806041efb601e9f",
+    "width": 513,
+    "height": 863,
+    "mode": "RGBA",
+    "image_index": 217
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 13@4x.png",
+    "bytes": 178060,
+    "sha256": "9c206ccc54afa6e9bca173f1b3adc67c6c232c76615fd491e6ac891cf6bdc122",
+    "width": 786,
+    "height": 655,
+    "mode": "RGBA",
+    "image_index": 218
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 14@4x.png",
+    "bytes": 384167,
+    "sha256": "d7850ea9fc6ede1b8c1e00958363ac630121ee13277701d680388909ce04ed1d",
+    "width": 790,
+    "height": 1334,
+    "mode": "RGBA",
+    "image_index": 219
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 1@4x.png",
+    "bytes": 204840,
+    "sha256": "91eae9147360038ceb5e69fb222fae24872c7b48807c21b9a1221b326f83442e",
+    "width": 1404,
+    "height": 848,
+    "mode": "RGBA",
+    "image_index": 220
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 2@4x.png",
+    "bytes": 133139,
+    "sha256": "5af0fa8edf80ced5936575398d9d4ec8ca84c206f72964d69d51780bfad75498",
+    "width": 895,
+    "height": 1485,
+    "mode": "RGBA",
+    "image_index": 221
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 3@4x.png",
+    "bytes": 245181,
+    "sha256": "a5c2986197615d7b46371ecdad6f0108703a19eb82ac239e59d62f12067d9a83",
+    "width": 2302,
+    "height": 983,
+    "mode": "RGBA",
+    "image_index": 222
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 4@4x.png",
+    "bytes": 236695,
+    "sha256": "6d4de25a0f006b56306e688b3ac9406f54e48054b5b6a6c6bfa1175ee0cf8721",
+    "width": 2303,
+    "height": 983,
+    "mode": "RGBA",
+    "image_index": 223
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 5@4x.png",
+    "bytes": 148963,
+    "sha256": "16fc64ba09ed635fcf5f245679b6b4bca00666a55b0e85b245c47abd6ff9687c",
+    "width": 1101,
+    "height": 1224,
+    "mode": "RGBA",
+    "image_index": 224
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 6@4x.png",
+    "bytes": 127659,
+    "sha256": "5330f87c312022b2bfe606132f105f19bcd12081551ca71d3a5f3b0d843ae692",
+    "width": 1155,
+    "height": 958,
+    "mode": "RGBA",
+    "image_index": 225
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 7@4x.png",
+    "bytes": 74845,
+    "sha256": "f654e1e00feec5bd79bbf529d2379df5cb0e1db08a8b002d04f63b33c9423a59",
+    "width": 1156,
+    "height": 969,
+    "mode": "RGBA",
+    "image_index": 226
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 8@4x.png",
+    "bytes": 182905,
+    "sha256": "5b6f32b983ff782a6c9fe0f56d324694dc1f4a8a7917d48f3abcbdde0069512d",
+    "width": 873,
+    "height": 1220,
+    "mode": "RGBA",
+    "image_index": 227
+  },
+  {
+    "path": "07_Coleccion/con borde/Recurso 9@4x.png",
+    "bytes": 193181,
+    "sha256": "1a33ddb63beb4ece5c8683c66feaaf0874740b431d7cc85ef94e82c19fbf0f89",
+    "width": 953,
+    "height": 582,
+    "mode": "RGBA",
+    "image_index": 228
+  },
+  {
+    "path": "07_Coleccion/Recurso 10@3x.png",
+    "bytes": 73793,
+    "sha256": "172345af34106113a08d9d182ec492b39b59f7811b4f31bdaa8d93a24205d16e",
+    "width": 747,
+    "height": 470,
+    "mode": "RGBA",
+    "image_index": 229
+  },
+  {
+    "path": "07_Coleccion/Recurso 10@4x.png",
+    "bytes": 125613,
+    "sha256": "6fb3975798ec6b760adbe522efddcb6767781b90a358fd26fa2d85fc9235c170",
+    "width": 1442,
+    "height": 907,
+    "mode": "RGBA",
+    "image_index": 230
+  },
+  {
+    "path": "07_Coleccion/Recurso 11@3x.png",
+    "bytes": 289464,
+    "sha256": "16c3f95edf91e826d2bbf7d6de516972f0defdf375304f6cecd8320ce3c8d2c8",
+    "width": 377,
+    "height": 764,
+    "mode": "RGBA",
+    "image_index": 231
+  },
+  {
+    "path": "07_Coleccion/Recurso 11@4x.png",
+    "bytes": 102429,
+    "sha256": "fe79cabd5b6a329683c181ce08b4471efc150d8059a82457c2251d8998d780ab",
+    "width": 1443,
+    "height": 907,
+    "mode": "RGBA",
+    "image_index": 232
+  },
+  {
+    "path": "07_Coleccion/Recurso 14@3x.png",
+    "bytes": 136589,
+    "sha256": "15d80f05395f0d45dc9088b17a00fd16f5acdaeba486260f3dba4ef75c770608",
+    "width": 406,
+    "height": 330,
+    "mode": "RGBA",
+    "image_index": 233
+  },
+  {
+    "path": "07_Coleccion/Recurso 15@3x.png",
+    "bytes": 81030,
+    "sha256": "0d02521e64e285e6d6ed4414a37844c0dd847c6d3a27ef806e3626edf6aff77b",
+    "width": 349,
+    "height": 642,
+    "mode": "RGBA",
+    "image_index": 234
+  },
+  {
+    "path": "07_Coleccion/Recurso 16@3x.png",
+    "bytes": 57439,
+    "sha256": "634bfbcece18d42dd0114ee4a3658f58816a04c3eb07a3244d45c17ca31509d9",
+    "width": 446,
+    "height": 952,
+    "mode": "RGBA",
+    "image_index": 235
+  },
+  {
+    "path": "07_Coleccion/Recurso 17@3x.png",
+    "bytes": 56389,
+    "sha256": "a6cf6d8ddc72f956c8ae9190518f97ba5cbd2834bd229bbe1aff05776dcef861",
+    "width": 356,
+    "height": 522,
+    "mode": "RGBA",
+    "image_index": 236
+  },
+  {
+    "path": "07_Coleccion/Recurso 18@3x.png",
+    "bytes": 316890,
+    "sha256": "6f18d9bdcfa60dd733e43c2f604d7c9bcb3d78e0af0eaa4d819fe28c9cae4ba2",
+    "width": 506,
+    "height": 712,
+    "mode": "RGBA",
+    "image_index": 237
+  },
+  {
+    "path": "07_Coleccion/Recurso 19@3x.png",
+    "bytes": 161183,
+    "sha256": "119db18613de966d7625572d9b58c5e2a5659700e149da2b403a9860c52c91fe",
+    "width": 416,
+    "height": 251,
+    "mode": "RGBA",
+    "image_index": 238
+  },
+  {
+    "path": "07_Coleccion/Recurso 4@3x.png",
+    "bytes": 77962,
+    "sha256": "4289a242ce87fd4f67ad8c28da2bdfea80190a6ad56441683e1e9416a9c44123",
+    "width": 508,
+    "height": 431,
+    "mode": "RGBA",
+    "image_index": 239
+  },
+  {
+    "path": "07_Coleccion/Recurso 8@3x.png",
+    "bytes": 83816,
+    "sha256": "faf1c27d66e125d2fdeaa3729116c6109c26c3bfd5e69d3804defa60425a5a34",
+    "width": 612,
+    "height": 715,
+    "mode": "RGBA",
+    "image_index": 240
+  },
+  {
+    "path": "07_Coleccion/Recurso 9@3x.png",
+    "bytes": 77625,
+    "sha256": "98cf7eaa6c434e5069c1cb02c860931b680843dc1b6ed653c5b41bee23f85754",
+    "width": 747,
+    "height": 471,
+    "mode": "RGBA",
+    "image_index": 241
+  },
+  {
+    "path": "07_Coleccion/Short baggy@2x (1).png",
+    "bytes": 113496,
+    "sha256": "27f42ffa03504ac747fbcfd7dd45e07ce3d56d4618564040796883aa0597c010",
+    "width": 316,
+    "height": 495,
+    "mode": "RGBA",
+    "image_index": 242
+  },
+  {
+    "path": "08_Backstage/20260702_182444.jpg",
+    "bytes": 523325,
+    "sha256": "0abcd4278663b897c075067271507c17703653ad9dfda5f04ee80548731c4855",
+    "width": 1536,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 243
+  },
+  {
+    "path": "08_Backstage/DSC00598.jpg",
+    "bytes": 530378,
+    "sha256": "74960a75ad48ea8a4415536fb6c44b083bc68e4a5447a69132feaf98472c8dde",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 244
+  },
+  {
+    "path": "08_Backstage/DSC00606.jpg",
+    "bytes": 617961,
+    "sha256": "63e92b886f112e1fa376c117c6b13a7f3f51fe58450e98f38f81faffa1daed13",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 245
+  },
+  {
+    "path": "08_Backstage/DSC00610.jpg",
+    "bytes": 452095,
+    "sha256": "ac7b3586c4a001c679139a4559581ea5673b5d2e2a8f00a2107b5894d7221bc9",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 246
+  },
+  {
+    "path": "08_Backstage/DSC00612.jpg",
+    "bytes": 509834,
+    "sha256": "558defe1770798dbeff3b0884ed4f3a7f5b8f734cf4d1dde2a3a45b4a4c8362b",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 247
+  },
+  {
+    "path": "08_Backstage/DSC00613.jpg",
+    "bytes": 565745,
+    "sha256": "655df93f4d6744b880eca79fb3d9582b5253ec037cb7a3b5ec042e97560fdb25",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 248
+  },
+  {
+    "path": "08_Backstage/DSC00614.jpg",
+    "bytes": 444868,
+    "sha256": "b10e486f0a0fa1dff160556d662c7ef218cad59de2f5189687b877c345580546",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 249
+  },
+  {
+    "path": "08_Backstage/DSC00656.jpg",
+    "bytes": 541655,
+    "sha256": "6328249fc548b8d303269102bb93318c4d37b10e69144f81d9fb4595ab83ea26",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 250
+  },
+  {
+    "path": "08_Backstage/DSC01336.jpg",
+    "bytes": 472464,
+    "sha256": "5a10813dbbc1054d8627d689ea5df8d9e7d09042d08e5d7a80f7d407a1bb6740",
+    "width": 2048,
+    "height": 1152,
+    "mode": "RGB",
+    "image_index": 251
+  },
+  {
+    "path": "08_Backstage/DSC04851.jpg",
+    "bytes": 670568,
+    "sha256": "d6af5a659ecf55699269906c10d704419320cb52a8004726ba454a9e6f1be9c1",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 252
+  },
+  {
+    "path": "08_Backstage/DSC04858.jpg",
+    "bytes": 617502,
+    "sha256": "c42fa2678b8cd11e2502aa7626a5f6ae13e2040190dfba5c6a750e9a0f075741",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 253
+  },
+  {
+    "path": "08_Backstage/DSC04861.jpg",
+    "bytes": 676963,
+    "sha256": "ab8c056ad45a9d7b7ee633f5b4a1d44fb031a95df0c15d4ba0b8c6950e826f89",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 254
+  },
+  {
+    "path": "08_Backstage/DSC04865.jpg",
+    "bytes": 707065,
+    "sha256": "738a19074a91739f852fed45a59f6c61509aa682cb0ecd78802a71b4ab990e7d",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 255
+  },
+  {
+    "path": "08_Backstage/DSC04877.jpg",
+    "bytes": 955025,
+    "sha256": "d84028eb24b98950b58db4d1254c28f032819dccda834315e5b0633865e37cd9",
+    "width": 1365,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 256
+  },
+  {
+    "path": "08_Backstage/DSC04890.jpg",
+    "bytes": 431631,
+    "sha256": "eb25431b1adc7ea0947ef070c374b354bd7c8a8008afa24fed563abf4e3b1b90",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 257
+  },
+  {
+    "path": "08_Backstage/DSC04892.jpg",
+    "bytes": 1149171,
+    "sha256": "e8a6dcb446bf8b35f0ded1dc6b1ae668bef7003eae7f41c1c69313763169c1f9",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 258
+  },
+  {
+    "path": "08_Backstage/DSC04912.jpg",
+    "bytes": 850044,
+    "sha256": "edaeb91f025f99abf928d53f8fc4dc6d4b25e572bd756f9af6ab60918659364b",
+    "width": 2048,
+    "height": 1151,
+    "mode": "RGB",
+    "image_index": 259
+  },
+  {
+    "path": "08_Backstage/DSC04933.jpg",
+    "bytes": 805786,
+    "sha256": "f8e7472745115de95bda29f2c0c858cde2eba33f140292628ac3d7b4ae68a116",
+    "width": 1151,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 260
+  },
+  {
+    "path": "08_Backstage/DSC04940.jpg",
+    "bytes": 767058,
+    "sha256": "29ccdf36b1f5fe0af7c63de08bd73afe9b63640b37125f2ae02e59327458edb6",
+    "width": 2048,
+    "height": 1151,
+    "mode": "RGB",
+    "image_index": 261
+  },
+  {
+    "path": "08_Backstage/DSC04956.jpg",
+    "bytes": 816070,
+    "sha256": "bb01255bfd8cca0b1c7686dc5ee569620e178851c8a0d6e43ad9aa5045dd31ae",
+    "width": 1151,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 262
+  },
+  {
+    "path": "08_Backstage/DSC04958.jpg",
+    "bytes": 542702,
+    "sha256": "b05a90c0536226f3f57054efd0137bd1560fb14ac232c5704077c15dba640061",
+    "width": 1151,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 263
+  },
+  {
+    "path": "08_Backstage/DSC04961.jpg",
+    "bytes": 1009724,
+    "sha256": "900840f3e931975c8250c130a76ab76b3b82225b8cafb363c26bad0f21c9b65f",
+    "width": 2048,
+    "height": 1151,
+    "mode": "RGB",
+    "image_index": 264
+  },
+  {
+    "path": "08_Backstage/IMG_2739.jpg",
+    "bytes": 532306,
+    "sha256": "f1020e1751ab2fe28b9169d51175def14e137c2c8e847d30089af627a47b1b0b",
+    "width": 1152,
+    "height": 2048,
+    "mode": "RGB",
+    "image_index": 265
+  },
+  {
+    "path": "08_Backstage/IMG_6585.jpg",
+    "bytes": 598527,
+    "sha256": "6904777e31d6e9a48199096d949dfbe6db7bf2de9aeba45b7e54f0e71e826670",
+    "width": 2048,
+    "height": 1730,
+    "mode": "RGB",
+    "image_index": 266
+  },
+  {
+    "path": "08_Backstage/IMG_6597.jpg",
+    "bytes": 787354,
+    "sha256": "baaa1ab707273bf468bd7c9498d2bba8e5211e8e955c08794b78a0a859e1d9cf",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 267
+  },
+  {
+    "path": "08_Backstage/IMG_6608.jpg",
+    "bytes": 1113668,
+    "sha256": "11eec881e3534c06edc1ab210e407368b872a925cba414164a47f6777bc8e393",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 268
+  },
+  {
+    "path": "08_Backstage/IMG_6627.jpg",
+    "bytes": 424531,
+    "sha256": "a9cc1ab6b09f5945eb6dfd1010417b9b6f947dfc87b9b0faca9434cc814ae4ae",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 269
+  },
+  {
+    "path": "08_Backstage/IMG_6631.jpg",
+    "bytes": 470870,
+    "sha256": "2085bf574b49a5836e2f6587c9d2cd468b19d725280d6ae535241c7220b78a8c",
+    "width": 2048,
+    "height": 1365,
+    "mode": "RGB",
+    "image_index": 270
+  },
+  {
+    "path": "09_Videos/video-output-A2398165-279C-4046-9512-D792C6B444F7-1.mp4",
+    "bytes": 88808108,
+    "sha256": "8669f0d52420d11f07c3f33b7e14e17b06a89c12a6612220f834a6d0a7cacdd3"
+  },
+  {
+    "path": "09_Videos/video-output-E530B4F1-7A2E-4411-BBB8-2ECD9A85B581-1.mp4",
+    "bytes": 113925959,
+    "sha256": "58d9d2eb5ea4b1ba7f0e97dd4a5eb1e52319fee077ecdc21fe09f6a0dadd3f92"
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_102746_Instagram.jpg",
+    "bytes": 2684819,
+    "sha256": "fcc24a2cf7f5f26544e265668a801109d6fb4d03aee9903d53942d2ba5b535db",
+    "width": 3132,
+    "height": 3136,
+    "mode": "RGB",
+    "image_index": 271
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_102810_Instagram.jpg",
+    "bytes": 2416494,
+    "sha256": "dd388d859f993259f03b01f795990354e966ccad38b4b6064ca05f4a54fe34db",
+    "width": 3232,
+    "height": 3232,
+    "mode": "RGB",
+    "image_index": 272
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_102902_Instagram.jpg",
+    "bytes": 2784011,
+    "sha256": "37a72901092e1300f5880575976070e16b275fd18cfb3e6f66c967c401f0dfb1",
+    "width": 3152,
+    "height": 3152,
+    "mode": "RGB",
+    "image_index": 273
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_102919_Instagram.jpg",
+    "bytes": 2479573,
+    "sha256": "6e4870f2e317686b35795df3f07636264e87e33d995d31e593732f70165a8af5",
+    "width": 3192,
+    "height": 3192,
+    "mode": "RGB",
+    "image_index": 274
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_102939_Instagram.jpg",
+    "bytes": 2464566,
+    "sha256": "eda159e27e125c3dfdb0f48f2d66864a9eb4ac10731c9ac66a6755060a12d870",
+    "width": 3368,
+    "height": 3368,
+    "mode": "RGB",
+    "image_index": 275
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_103020_Instagram.jpg",
+    "bytes": 2853301,
+    "sha256": "1b9621eeeda77d44c80916f70707046ee3929e33d40f5c8c84a671197ca6b706",
+    "width": 3220,
+    "height": 3220,
+    "mode": "RGB",
+    "image_index": 276
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_110435_Instagram.jpg",
+    "bytes": 2845038,
+    "sha256": "cbbc0fb4b2d5333051e7227bed0eea96acb4c16642f0635eaf151cd93a3465b2",
+    "width": 3224,
+    "height": 3248,
+    "mode": "RGB",
+    "image_index": 277
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_110610_Instagram.jpg",
+    "bytes": 2544706,
+    "sha256": "c5572000cc23b2c0181aad84865620e773ac70c19aa7a52757562f0dc9fa22e0",
+    "width": 3376,
+    "height": 3376,
+    "mode": "RGB",
+    "image_index": 278
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_110625_Instagram.jpg",
+    "bytes": 3507986,
+    "sha256": "90781838738cd66163b79360fd677f139d91e29409767c75a134fa110e041911",
+    "width": 3300,
+    "height": 3300,
+    "mode": "RGB",
+    "image_index": 279
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_110839_Instagram.jpg",
+    "bytes": 3548358,
+    "sha256": "291c1b871473f7395341ef2dac8f18dbb176fa121568f56883033093aaafb870",
+    "width": 3172,
+    "height": 3172,
+    "mode": "RGB",
+    "image_index": 280
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_110902_Instagram.jpg",
+    "bytes": 3584290,
+    "sha256": "cc91937172b293db8374edca27b8b9376a0aa6a6e3f59889d76fdc2c941d9223",
+    "width": 3296,
+    "height": 3296,
+    "mode": "RGB",
+    "image_index": 281
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_110919_Instagram.jpg",
+    "bytes": 2629281,
+    "sha256": "eb9b2a088e8dada027bafc899a918570c50f2d319107e03e036f3cea989fa3f8",
+    "width": 3104,
+    "height": 3104,
+    "mode": "RGB",
+    "image_index": 282
+  },
+  {
+    "path": "10_Colaboradores/Screenshot_20260708_114738_Instagram.jpg",
+    "bytes": 3240240,
+    "sha256": "b25a5fa354cac91e04f4cf14f2a5326822b1abfff6850936876579fc0a58ef3f",
+    "width": 3344,
+    "height": 3344,
+    "mode": "RGB",
+    "image_index": 283
+  }
+]

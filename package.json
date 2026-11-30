@@ -1,0 +1,13 @@
+{
+  "name": "qimera-etapa-03-revista",
+  "version": "0.9.3",
+  "private": true,
+  "description": "Qimera#00: revista, entrevistas y catálogo de Colección.",
+  "scripts": {
+    "start": "node server.mjs",
+    "check": "node scripts/check.mjs",
+    "articles": "node scripts/generate-community-articles.mjs",
+    "package": "node scripts/package.mjs",
+    "pages": "node scripts/package.mjs --static-only && node scripts/prepare-github-pages.mjs"
+  }
+}

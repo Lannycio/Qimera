@@ -1,0 +1,9 @@
+# Tipografía y carrito — Revisión 0.4.1
+
+Exclusivo Qimera pasa a ser el primer bloque de Colección, antes de la portada y el catálogo. La portada de Colección, los títulos señalados de Revista y los enlaces del menú superior usan Mieszkanie, la fuente expresiva de los recursos proporcionados. Los textos de lectura mantienen Barlow Semi Condensed. La página principal de Revista reemplaza el ojo de su portada por un sello Qimera, un lazo y estrellas; también se sustituye el ojo de la franja de suscripción. No se alteran las páginas originales de la revista ni las entrevistas.
+
+Se añaden valores referenciales en CLP para los 13 diseños. Permanecen separados de los precios oficiales pendientes: `previewPrices` en `dist/content.js`, mientras `price` sigue en null. La indicación de precio referencial aparece en el catálogo, cada ficha, el resumen de carrito y la revisión de pedido. No se inventan tallas, stock, selección de exclusivos ni descuentos anuales.
+
+Cada tarjeta y ficha tiene Agregar al carrito. El carrito acepta visitantes y usuarios registrados, combina adiciones repetidas, permite cantidades enteras de 1 a 99, elimina prendas y calcula el subtotal. La selección persiste en este navegador. Los datos almacenados se validan al leerlos. Se accede desde la bolsa, desde el menú móvil o desde los enlaces del catálogo y las fichas. Revisar pedido abre un resumen de demostración: no crea pedidos, no solicita pago ni realiza cobros. El envío queda por calcular.
+
+La batería de comprobaciones cubre sintaxis, rutas, recursos, filtros y acceso previos, así como totales, cantidades inválidas, artículos repetidos, borrado, carrito vacío, persistencia, datos almacenados malformados y los seis estados de usuario. La revisión visual en Chrome sigue pendiente porque no hay un navegador conectado disponible en la sesión.

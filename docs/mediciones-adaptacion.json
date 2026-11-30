@@ -1,0 +1,88 @@
+{
+  "method": "Medición de texto con Georgia Bold Italic y las anchuras de columna de La Revista. Es una comprobación tipográfica, no una captura ni una prueba de renderizado de navegador.",
+  "title_samples": [
+    {
+      "viewport_width": 701,
+      "title_column_px": 196.5,
+      "before_title_px": 244.2,
+      "after_title_px": 186.4,
+      "fits_after": true
+    },
+    {
+      "viewport_width": 720,
+      "title_column_px": 202.5,
+      "before_title_px": 244.2,
+      "after_title_px": 186.2,
+      "fits_after": true
+    },
+    {
+      "viewport_width": 768,
+      "title_column_px": 217.6,
+      "before_title_px": 244.2,
+      "after_title_px": 201.8,
+      "fits_after": true
+    },
+    {
+      "viewport_width": 800,
+      "title_column_px": 227.7,
+      "before_title_px": 244.2,
+      "after_title_px": 209.9,
+      "fits_after": true
+    },
+    {
+      "viewport_width": 820,
+      "title_column_px": 232.7,
+      "before_title_px": 252.5,
+      "after_title_px": 215.3,
+      "fits_after": true
+    },
+    {
+      "viewport_width": 900,
+      "title_column_px": 257.9,
+      "before_title_px": 271.8,
+      "after_title_px": 237.0,
+      "fits_after": true
+    },
+    {
+      "viewport_width": 1024,
+      "title_column_px": 296.9,
+      "before_title_px": 311.7,
+      "after_title_px": 269.4,
+      "fits_after": true
+    },
+    {
+      "viewport_width": 1100,
+      "title_column_px": 320.8,
+      "before_title_px": 337.1,
+      "after_title_px": 287.3,
+      "fits_after": true
+    },
+    {
+      "viewport_width": 1280,
+      "title_column_px": 373.6,
+      "before_title_px": 389.1,
+      "after_title_px": 337.1,
+      "fits_after": true
+    },
+    {
+      "viewport_width": 1366,
+      "title_column_px": 400.6,
+      "before_title_px": 414.2,
+      "after_title_px": 357.6,
+      "fits_after": true
+    },
+    {
+      "viewport_width": 1536,
+      "title_column_px": 454.1,
+      "before_title_px": 452.1,
+      "after_title_px": 404.7,
+      "fits_after": true
+    }
+  ],
+  "header": {
+    "label_width_16px": 368,
+    "tablet_menu_rows": 2,
+    "breakpoint_px": 900
+  },
+  "visual_browser_review": "pending"
+}

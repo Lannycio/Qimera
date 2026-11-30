@@ -1,0 +1,122 @@
+[
+  {
+    "asset": "qimera-rosa.png",
+    "source": "02_Logotipo/Recurso 3@4x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "qimera-crema.png",
+    "source": "02_Logotipo/Recurso 24@4x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "qimera-simbolo.png",
+    "source": "02_Logotipo/Recurso 4@4x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "qimera-simbolo-crema.png",
+    "source": "02_Logotipo/Recurso 23@4x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "editorial-qimera.webp",
+    "source": "06_Fotos/Qimera/DSC00986.jpg",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "editorial-duo.webp",
+    "source": "06_Fotos/Qimera/DSC00958.jpg",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "editorial-babyangel.webp",
+    "source": "06_Fotos/Babyangel/DSC04493.jpg",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "editorial-malvidal.webp",
+    "source": "06_Fotos/Mal.vidal/DSC04656.jpeg",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "editorial-yuichan.webp",
+    "source": "06_Fotos/Yui-chan/DSC04766.jpg",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "prenda-polera.webp",
+    "source": "07_Coleccion/Recurso 4@3x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "prenda-falda.webp",
+    "source": "07_Coleccion/Recurso 15@3x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "prenda-short.webp",
+    "source": "07_Coleccion/Short baggy@2x (1).png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "prenda-vestido.webp",
+    "source": "07_Coleccion/Recurso 8@3x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "prenda-chaqueta.webp",
+    "source": "07_Coleccion/Recurso 9@3x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "prenda-lazo.webp",
+    "source": "07_Coleccion/Recurso 17@3x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "prenda-camisa.webp",
+    "source": "07_Coleccion/camisa@4x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "prenda-tote.webp",
+    "source": "07_Coleccion/Recurso 16@3x.png",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "estrella-dibujo.webp",
+    "source": "04_Recursos/hi.jpg",
+    "operation": "copia optimizada, sin generación con IA"
+  },
+  {
+    "asset": "mieszkanie9.otf",
+    "source": "03_Elementos/mieszkanie9.otf",
+    "operation": "copia original"
+  },
+  {
+    "asset": "revista-portada.webp",
+    "source": "05_Revista/Portada y contra + Indice y Final.pdf",
+    "operation": "imagen original de portada extraída sin marcas de impresión"
+  },
+  {
+    "asset": "revista-interior-1.webp",
+    "source": "05_Revista/Portada y contra + Indice y Final.pdf",
+    "operation": "imagen original extraída del PDF"
+  },
+  {
+    "asset": "revista-interior-3.webp",
+    "source": "05_Revista/Portada y contra + Indice y Final.pdf",
+    "operation": "imagen original extraída del PDF"
+  },
+  {
+    "asset": "lazo-original.webp",
+    "source": "04_Recursos/18436679719547944.jpg",
+    "operation": "copia optimizada del recurso original; sin generación con IA"
+  },
+  {
+    "asset": "generated/retro-computer.png",
+    "source": "Generación con IA para la revisión de Comunidad",
+    "operation": "recurso decorativo nuevo en PNG con transparencia; no reemplaza fotografías o prendas originales"
+  }
+]
